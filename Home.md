@@ -5,16 +5,16 @@ This is a very simple guide to adding or editing thoughts within the development
 # Accessing Thoughts
 ![image](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/da21f222-952d-45e8-af74-a2349c16001c)
 
-Thoughts are accessed by going to the resources, dict, and finally the thought folder. The thought folder contains two separate folders, based on if the cat thinking the thought is alive or dead.
+Thoughts are accessed by going to the resources, dict, and the thought folder. The thought folder contains two separate folders based on whether the cat thinks the thought is alive or dead.
 
-The alive folder contains all thoughts regarding being alive and/or in certain roles (inside or outside the clan, like lost cats, kittypets, or rogues), while the dead folder contains all thoughts regarding being dead and/or in certain death placements (Dark Forest, StarClan, and the Unknown Residence).
+The alive folder contains all thoughts regarding being alive (whether the thinker is inside or outside the clan, like lost cats, kittypets, or rogues). Additionally, the dead folder contains all thoughts regarding being dead in the Dark Forest, StarClan, and the Unknown Residence.
 
 ![Screenshot 2024-04-20 060949](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/1d57924a-b64f-4b05-821a-06694798c1e2)
 ![Screenshot 2024-04-20 061018](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/7fbe2365-4c8c-4a6c-8aa9-7c94ed86eba9)
 
 # Thought Format
 
-When adding or altering thoughts, its important to know how they are structured in order to not cause errors. The thought format is:
+It's essential to know how thoughts are formatted when adding or altering them so that you don't cause errors. The thought format is:
 
       {
         "id": " ",
@@ -48,50 +48,50 @@ When adding or altering thoughts, its important to know how they are structured 
        }
        
 > [!IMPORTANT]
-> If a constraint is not used, then you can remove it from the thought as to make the JSONS less heft and more readable.
+> If you do not use a constraint, you can remove it from the thought to make the JSONS less hefty and more readable.
 
 ## Tags
-Each constraint has their own specific tags, which will limit the thought to occurring only when that constraint is met (IE if "season": is leafbare, then the thought will only have a chance of occurring once the players Clan is in leafbare).
+Each constraint within a thought has specific tags that limit the thought to occurring only when that constraint is fulfilled (IE, if the tag used is "leaf-bare," then the thought will only have a chance of occurring once the player Clan is in leaf-bare).
 ***
 
 **ID:**
-Separates the thoughts into their formats, and generally includes the condition, personality, age, and status of the main_cat, as well as the condition, personality, age, and status of any other cat mentioned.
+Separates the thoughts into their blocks. Generally, the ID includes the condition, personality, age, and status of the main_cat, as well as the condition, personality, age, and status of any other cat mentioned.
 * paralyzed_gen_to_alive_gen
 * insecure_apprentice
 * general_formerclancat_dead_thoughts
 
 
 **BIOME:**
-Constrains the thought to only occur if a specific biome is chosen.
+Constrains the thought to only occur if a player chooses a specific biome.
 > "plains", "beach", "mountainous", "forest",
 
 
 **SEASON:**
-Constrains the thought to only occur once the Clan is in a specific season:
+Constrains the thought to only occur once the Clan is in a specific season.
 > "Newleaf", "Greenleaf", "Leaf-fall", "Leaf-bare",
 
 
 **CAMP:**
-Constrains the thought to only occur if a specific camp type is chosen (IE “camp4”, which is the lake camp in the forest). Furthermore, you can check the image file names of the camps to find the which number they are:
+Constrains the thought to only occur if a specific camp type is chosen (IE “camp4”, which is the lake camp in the forest). Furthermore, you can check the image file names of the camps to find the which number they are.
 > "camp1", "camp2", "camp3","camp4",
 
 
 **THOUGHTS:**
-This is where the text that will be displayed in-game is placed, current abbreviations that work are r_c (for random_cat) and c_n (for player clan name):
+This is where the text that will be displayed in-game is placed, current abbreviations that work are r_c (for random_cat) and c_n (for player clan name).
 * "Mewls pitifully for milk" (gen_dead_newborn)
 * "Wonders if {PRONOUN/m_c/subject} would have gotten the chance to do r_c's first check-up" (general_med_cat_app_to_dead_starclan_newborn1)
 * "Is wondering if r_c would have been {PRONOUN/m_c/poss} friend" (kit_dead_kit)
 
 
 **HAS_INJURIES:**            
-Constraints the thought to only occur if m_c (the cat that is thinking the thought) or r_c (the cat that is being thought about) has a certain condition (either illness or injury). The "any" tag means the thought will occur if either are experiencing ANY injury:
+Constraints the thought to only occur if m_c (the cat that is thinking the thought) or r_c (the cat that is being thought about) has a certain condition (either illness or injury). The "any" tag means the thought will occur if either are experiencing ANY injury.
 > "seizure", "diarrhea", "fleas", "greencough", "kittencough", "an infected wound", "carrionplace disease", "redcough", "running nose", "whitecough", "yellowcough", "a festering wound", "heat stroke", "heat exhaustion", "stomachache", "constant nightmares", "grief stricken", "malnourished", "starving"
 
 > "claw-wound", "bite-wound", "cat bite", "beak bite", "snake bite", "rat bite", "tick bites", "blood loss", "broken jaw", "broken bone", "mangled leg", "dislocated joint", "joint pain", "sprain", "mangled tail", "bruises", "cracked pads", "sore", "phantom pain", "scrapes", "small cut", "torn pelt", "torn ear", "frostbite", "recovering from birth", "water in their lungs", "burn", "severe burn", "shock", "lingering shock", "shivering", "dehydrated", "head damage", "damaged eyes", "quilled by a porcupine", "broken back", 	"poisoned", "bee sting", "headache", "severe headache", "pregnant", "any",
 
 
 **PERM_CONDITIONS:**
-Constraints the thought to only occur if m_c (the cat that is thinking the thought) or r_c (the cat that is being thought about) has a certain perm condition. The "any" tag means the thought will occur if either have ANY permanent condition:
+Constraints the thought to only occur if m_c (the cat that is thinking the thought) or r_c (the cat that is being thought about) has a certain perm condition. The "any" tag means the thought will occur if either have ANY permanent condition.
 > [!CAUTION]
 > When writing thoughts specific to permanent conditions, avoid using ableist rhetoric and pity-porn.
 * **Avoid:** "Is proud of their blindness doesn't slow them down" / Drags their old body across the clearing"
@@ -121,12 +121,12 @@ Constrains the thought to only occur if m_c or r_c are within a certain age grou
 
 
 TRAIT_CONSTRAINT:
-Constrains the thought to only occur if m_c or r_c has a specific trait:
+Constrains the thought to only occur if m_c or r_c has a specific trait.
 > "troublesome", "lonesome", "fierce", "bloodthirsty", "cold", "childish", "playful", "charismatic", "bold", "daring", "nervous", "righteous", "insecure", "strict", "compassionate", "thoughtful", "ambitious", "confident", "adventurous", "calm", "careful", "faithful", "loving", "loyal", "responsible", "shameless", "sneaky", "strange", "vengeful", "wise", "arrogant", "competitive", "grumpy", "cunning", "oblivious", "gloomy", "sincere", "flamboyant", "rebellious",
 
 
 **SKILL_CONSTRAINT:**
-Constrains the thought to occur only if m_c or r_c has a specific skill:
+Constrains the thought to occur only if m_c or r_c has a specific skill.
 
 > [!NOTE]
 > This section is formatted with the tag on top ("TEACHER,1") followed by which skill they correspond to ("quick to help").
@@ -268,7 +268,7 @@ Constrains the thought to occur only if m_c or r_c has a specific skill:
 ***
 
 **RANDOM_LIVING/OUTSIDE_STATUS:**
-Constrains the thought if r_c has a specific place of death (first set of tags) or outside role (second set of tags):
+Constrains the thought if r_c has a specific place of death (first set of tags) or outside role (second set of tags).
 > "living", "starclan", "darkforest", "unknownresidence",
 
 > "kittypet", "loner", "rogue", "former Clancat", "exiled", "lost", "outside cat", "clancat",
