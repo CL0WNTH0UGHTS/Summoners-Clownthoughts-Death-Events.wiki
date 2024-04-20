@@ -377,3 +377,9 @@ Verb tags, much similar to pronoun tags, serve to procedurally change verbs to m
 The best ways to fix this is to first, double check that all the pronouns are properly tagged and rely on copy and pasting the actual filled out versions of the code ( {VERB/cat/plural/singular} ), or to copy and paste your code into [Clangen Pronoun Tag Tester (cgen-tools.github.io)](https://cgen-tools.github.io/pronoun-tester/), which will show if the thought has an error in the tagging and makes sense given different pronouns
 
 ## Thought not occurring at all
+If, while editing or adding thoughts, you notice the thought hasn't appeared once while testing it in game, it could either be really terrible luck or you mis-spelled a constraint tag. If a thought is more 'complex' (IE has more constraints it must meet to appear), then there is less of a chance it will appear. However, if you have a 'simple' thought and it hasn't appeared once, then it could indicate there is a tag misspelling.
+
+![image](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/fe6cafee-5204-4c6a-8091-0167a78239b0)
+In a quick 10 moon study with a "simple" thought (this one had one constraints), the thought appeared for most moons. However, when I did the same clan within the same amount of cats and with the same thought just having a single misspelled tag, it didn't occur once.
+
+If you think there is an error with the thought not occuring, you best bet is to thoroughly check all the tags over, as even just a simple misspelling (IE any to ny) can cause the thought to glitch out.
