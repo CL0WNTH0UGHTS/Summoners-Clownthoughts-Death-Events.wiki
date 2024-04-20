@@ -282,19 +282,7 @@ Some general notes for thoughts:
 * If the thought is unique to one status, put it into its respective .json without the "main_status_constraint" (we only use it, as stated above, if it can apply to multiple roles)
 * Try and avoid adding punctuation to the end of a thought (however, this is one of those rules that is "know it before you break it")
 
-    {
-        "id": "fierce_deputy",
-        "thoughts": [
-            "Is sternly instructing a patrol about the importance of strength in defending the Clan",
-            "Feels a rush of adrenaline at the thought of an upcoming battle",
-            "Impressed {PRONOUN/m_c/poss} Clanmates by scaring off an intruder"
-        ],
-        "main_trait_constraint": [
-            "fierce"
-        ]
-    }
-
-_Found in the alive folder > deputy.json_
+Some examples of thoughts include:
 
     {
         "id": "gen_dead_exiled",
@@ -313,3 +301,61 @@ _Found in the alive folder > deputy.json_
 
 _Found in the dead folder > Unknown Residence folder > exiled.json_
 
+    {
+        "id": "fierce_deputy",
+        "thoughts": [
+            "Is sternly instructing a patrol about the importance of strength in defending the Clan",
+            "Feels a rush of adrenaline at the thought of an upcoming battle",
+            "Impressed {PRONOUN/m_c/poss} Clanmates by scaring off an intruder"
+        ],
+        "main_trait_constraint": [
+            "fierce"
+        ]
+    }
+
+_Found in the alive folder > deputy.json_
+
+# Common Errors
+## In-Game Text
+
+If, while editing or adding new thoughts to any of the jsons, you boot up the game and notice all of the cats share the same bug message ("Prrp! You shouldn't see this! Report as a bug."), then you've either left an extra comma somewhere within the additions or alterations (also referred to as a trailing comma), removed a comma that was needed, or used a non-ASCII character.
+
+![Screenshot 2024-04-17 082047](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/053f58e4-7b2b-4fb7-b2dd-94a2a19cda28)
+
+
+### Extra (trailing) commas
+
+Trailing commas occur whenever a comma is added after a piece of code that has nothing following, in which JSONS are unable to read the rest of the code and throw errors out. Some examples of trailing commas include:
+
+![Screenshot 2024-04-17 083130](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/b41ee9f7-165b-4a60-92bf-4cf4215f4b97)
+![Screenshot 2024-04-17 083009](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/2daaf497-2239-40a0-b3f6-1ca1014a7dd1)
+
+To fix trailing commas, a good start is to copy what you have added/edited and paste it into `https://jsonlint.com/`. The tool checks if there are any fancy characters (non-ASCII), trailing commas, or missing commas, then directs you and what to remove/add.
+
+![Screenshot 2024-04-17 181501](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/85bd9d05-7498-4d32-bdc7-cbe277fe131e)
+![Screenshot 2024-04-17 181525](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/70fcfdc1-f956-4b40-9fc0-716b9e04e2b2)
+
+### Missing commas
+
+Missing commas occur whenever a comma separating two "keys-values" is deleted or left off, leaving the JSON unable to fully read the code. Some examples include:
+
+![Screenshot 2024-04-17 185427](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/a38f0652-b9c7-4a28-a2d2-ae8a80ef7eaf)
+
+To fix missing commas, a good start is to copy what you have added/edited and paste it into `https://jsonlint.com/`. As previously mentioned, the tool checks if there is any issues within the JSON, and notifies if there is any.
+
+![Screenshot 2024-04-17 185356](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/4a4f43f0-9733-4f30-b124-63a7f71bd832)
+
+
+### Non-ASCII characters
+
+Non-ASCII characters (characters not in the American Standard Code for Information Interchange) are often due to fancy quotation marks (“”) or misplaced characters. Some examples include:
+
+![Screenshot 2024-04-17 190152](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/1f9cadb6-df9b-437f-93bc-4d2a53bb729d)
+
+To fix or identify non-ASCII characters, a good place to start is to copy what you have added/edited and paste it into `https://jsonlint.com/`. As previously mentioned, the tool checks if there are any issues within the JSON, and notifies if there is any.
+
+![Screenshot 2024-04-17 190457](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/a98ee226-e167-4710-9c54-9e1127a04064)
+
+
+## Error2
+## Thought not occurring at all
