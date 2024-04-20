@@ -72,7 +72,7 @@ Constrains the thought to only occur once the Clan is in a specific season:
 
 
 **CAMP:**
-Constrains the thought to only occur if a specific camp type is chosen (IE “camp4”, which is the lake camp in the forest):
+Constrains the thought to only occur if a specific camp type is chosen (IE “camp4”, which is the lake camp in the forest). Furthermore, you can check the image file names of the camps to find the which number they are:
 > "camp1", "camp2", "camp3","camp4",
 
 
