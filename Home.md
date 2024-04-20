@@ -1,6 +1,6 @@
 _by summoner (clownthoughts)_
 
-This is a very simple guide to adding or editing thoughts within the developmental version of ClanGen. For a more advanced tutorial, which includes all the current tags (what is used to sort, summon, and constrain the thoughts to occurring when specific parameters are meet), common mistakes, and notes for thoughts going into official versions of ClanGen, go to **[insert link to bible here].**
+This is a very simple guide to adding or editing thoughts within the developmental version of ClanGen.
 
 # Accessing Thoughts
 ![image](https://github.com/CL0WNTH0UGHTS/Summoners-Clownthoughts-Death-Events/assets/124001594/da21f222-952d-45e8-af74-a2349c16001c)
