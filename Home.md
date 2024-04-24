@@ -1,3 +1,17 @@
+| **INJURY POOL NAME** 	| **INJURIES**                                                            	|
+|----------------------	|-------------------------------------------------------------------------	|
+| "battle_injury"      	| "claw-wound", "cat bite", "mangled leg", "mangled tail", "torn pelt"    	|
+| "minor_injury"       	| "sprain", "sore", "bruises", "scrapes"                                  	|
+| "blunt_force_injury" 	| "broken bone", "broken back", "head damage", "broken jaw"               	|
+| "hot_injury"         	| "heat exhaustion", "heat stroke", "dehydrated"                          	|
+| "cold_injury"        	| "shivering", "frostbite"                                                	|
+| "big_bite_injury"    	| "bite-wound", "broken bone", "torn pelt", "mangled leg", "mangled tail" 	|
+| "small_bite_injury"  	| "bite-wound", "torn ear", "torn pelt", "scrapes"                        	|
+| "beak_bite"          	| "beak bite", "torn ear", "scrapes"                                      	|
+| "rat_bite"           	| "rat bite", "torn ear", "torn pelt"                                     	|
+
+***
+
 | **SKILL,**       	| **1**                            	| **2**                     	| **3**                    	| **4**                          	|
 |------------------	|----------------------------------	|---------------------------	|--------------------------	|--------------------------------	|
 | **TEACHER,**     	| "quick to help",                 	| "good teacher",           	| "great teacher",         	| "excellent teacher",           	|
