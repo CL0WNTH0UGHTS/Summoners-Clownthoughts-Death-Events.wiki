@@ -14,3 +14,11 @@ Pronouns are stored as:
         },
 
 With each line (subject, object, poss, inposs, and self) refer to the different conjugations that pronouns have:
+| Subject (“subject”) 	| Object (“object”) 	| Possessive (“poss”) 	| Independent Possessive (“inposs”) 	| Reflexive (“self”)     	|
+|---------------------	|-------------------	|---------------------	|-----------------------------------	|------------------------	|
+| he                  	| him               	| his                 	| his                               	| himself                	|
+| she                 	| her               	| her                 	| hers                              	| herself                	|
+| they                	| them              	| their               	| theirs                            	| themselves or themself 	|
+
+>NOTE
+>technically, “themselves” is the most formally correct. However, for the singular usage, “themself” is sometimes also used.
