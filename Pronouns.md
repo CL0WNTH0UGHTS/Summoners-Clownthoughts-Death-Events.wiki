@@ -1,3 +1,5 @@
+_written by Key and Summoner_
+
 ClanGen, with the addition of the new pronoun system (which would allow players to assign cats their own sets of pronouns), requires that every text that involves a singular use of _they_ have a pronoun tag on it, as to be automatically replaced by the chosen cats pronouns.
 
 Pronouns are stored as:
