@@ -1,5 +1,3 @@
-Pronoun and Verb Tagging
-
 ClanGen, with the addition of the new pronoun system (which would allow players to assign cats their own sets of pronouns), requires that every text that involves a singular use of _they_ have a pronoun tag on it, as to be automatically replaced by the chosen cats pronouns.
 
 Pronouns are stored as:
@@ -31,3 +29,10 @@ The "conju" line determines on how to conjugate verbs. There are only two basic 
 | 2                    	| Singular verbs (is, runs, ext) 	|
 
 Each cat stores a list of pronoun dictionaries, to allow for multiple pronouns for a single cat. When processing a snippet of text, a random pronoun from the list will be selected and used consistently throughout the snippet. 
+
+## Pronoun Tagging Text
+
+For the cats pronouns to appear within text, any usage of singular they should be replaced with:
+     
+        {PRONOUN/cat_name_replacement/conjugation/optional_tags}
+       
