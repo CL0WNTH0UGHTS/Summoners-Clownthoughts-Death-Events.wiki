@@ -42,10 +42,12 @@ For the cats pronouns to appear within text, any usage of singular they should b
 
 ### Examples
 
-    “m_c was terrifed. They ran home as fast as they could. When m_c got there, they checked themself over for injuries.”
+    “m_c was terrifed. They ran home as fast as they could.
+    When m_c got there, they checked themself over for injuries.”
 
 Becomes:
 
-“m_c was terrifed. {PRONOUN/m_c/subject/CAP} ran home as fast as {PRONOUN/m_c/subject} could. When m_c got there, {PRONOUN/m_c/subject} checked {PRONOUN/m_c/self} over for injuries.”
+    “m_c was terrifed. {PRONOUN/m_c/subject/CAP} ran home as fast as {PRONOUN/m_c/subject} could. 
+    When m_c got there, {PRONOUN/m_c/subject} checked {PRONOUN/m_c/self} over for injuries.”
 
        
