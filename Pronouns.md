@@ -14,6 +14,7 @@ Pronouns are stored as:
         },
 
 With each line (subject, object, poss, inposs, and self) refer to the different conjugations that pronouns have:
+
 | Subject (“subject”) 	| Object (“object”) 	| Possessive (“poss”) 	| Independent Possessive (“inposs”) 	| Reflexive (“self”)     	|
 |---------------------	|-------------------	|---------------------	|-----------------------------------	|------------------------	|
 | he                  	| him               	| his                 	| his                               	| himself                	|
@@ -21,3 +22,12 @@ With each line (subject, object, poss, inposs, and self) refer to the different 
 | they                	| them              	| their               	| theirs                            	| themselves or themself* 	|
 
 >*technically, “themselves” is the most formally correct. However, for the singular usage, “themself” is sometimes also used.
+
+The "conju" line determines on how to conjugate verbs. There are only two basic verb conjugations that ClanGen uses: singular and plural.  Although they/them can be singular, it still takes plural verbs. The same can be said for some non-standard/neopronouns.
+
+| **Value of “conju”** 	| **Verb conjugations**          	|
+|----------------------	|--------------------------------	|
+| 1                    	| Plural verbs (are, run, ext)*  	|
+| 2                    	| Singular verbs (is, runs, ext) 	|
+
+Each cat stores a list of pronoun dictionaries, to allow for multiple pronouns for a single cat. When processing a snippet of text, a random pronoun from the list will be selected and used consistently throughout the snippet. 
