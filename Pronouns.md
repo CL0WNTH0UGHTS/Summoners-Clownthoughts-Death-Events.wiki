@@ -35,4 +35,7 @@ Each cat stores a list of pronoun dictionaries, to allow for multiple pronouns f
 For the cats pronouns to appear within text, any usage of singular they should be replaced with:
      
         {PRONOUN/cat_name_replacement/conjugation/optional_tags}
+* "cat_name_replacement" is a stand-in for the replacement text for the cat’s name (r_c, s_c, m_c, p_l)
+* "conjugation" is a stand-in for any of the 5 conjugations stored in the pronoun dictionary (subject, object, poss, inposs, and self)
+* "optional_tags" is a stand-in for anything else that would need to happen to the pronoun. Currently (4/24/24), it is only CAP (to capitalize the first letter of the pronoun)
        
