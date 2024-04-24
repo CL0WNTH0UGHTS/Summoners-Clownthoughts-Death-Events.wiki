@@ -18,7 +18,6 @@ With each line (subject, object, poss, inposs, and self) refer to the different 
 |---------------------	|-------------------	|---------------------	|-----------------------------------	|------------------------	|
 | he                  	| him               	| his                 	| his                               	| himself                	|
 | she                 	| her               	| her                 	| hers                              	| herself                	|
-| they                	| them              	| their               	| theirs                            	| themselves or themself 	|
+| they                	| them              	| their               	| theirs                            	| themselves or themself* 	|
 
->NOTE
->technically, “themselves” is the most formally correct. However, for the singular usage, “themself” is sometimes also used.
+>*technically, “themselves” is the most formally correct. However, for the singular usage, “themself” is sometimes also used.
