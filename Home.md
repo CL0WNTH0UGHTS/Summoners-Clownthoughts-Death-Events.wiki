@@ -26,6 +26,41 @@
 
 
 
+
+
+
+
+
+
+
+| **SKILL,**       	| **1**                            	| **2**                     	| **3**                    	| **4**                          	|
+|------------------	|----------------------------------	|---------------------------	|--------------------------	|--------------------------------	|
+| **TEACHER,**     	| "quick to help",                 	| "good teacher",           	| "great teacher",         	| "excellent teacher",           	|
+| **HUNTER,**      	| "moss-ball hunter",              	| "good hunter",            	| "great hunter",          	| "renowned hunter",             	|
+| **FIGHTER,**     	| "avid play-fighter",             	| "good fighter",           	| "formidable fighter",    	| "unusually strong fighter"     	|
+| **RUNNER,**      	| "never sits still",              	| "fast runner",            	| "incredible runner",     	| "fast as the wind",            	|
+| **CLIMBER,**     	| "constantly climbing",           	| "good climber",           	| "great climber",         	| "impressive climber",          	|
+| **SWIMMER,**     	| "splashes in puddles",           	| "good swimmer",           	| "talented swimmer",      	| "fish-like swimmer",           	|
+| **SPEAKER,**     	| "confident with words",          	| "good speaker",           	| "great speaker",         	| "eloquent speaker",            	|
+| **MEDIATOR,**    	| "quick to make peace",           	| "good mediator",          	| "great mediator",        	| "skilled mediator"             	|
+| **CLEVER,**      	| "quick witted",                  	| "clever",                 	| "very clever",           	| "incredibly clever"            	|
+| **INSIGHTFUL,**  	| "careful listener",              	| "helpful insight",        	| "valuable insight",      	| "trusted advisor"              	|
+| **SENSE,**       	| "oddly observant",               	| "natural intuition",      	| "keen eye",              	| "unnatural senses"             	|
+| **KIT,**         	| "active imagination",            	| "good kitsitter",         	| "great kitsitter",       	| "beloved kitsitter",           	|
+| **STORY,**       	| "lover of stories",              	| "good storyteller",       	| "great storyteller",     	| "masterful storyteller"        	|
+| **LORE,**        	| "interested in Clan history",    	| "learner of lore",        	| "lore keeper",           	| "lore master"                  	|
+| **CAMP,**        	| "picky nest builder",            	| "steady paws",            	| "den builder",           	| "camp keeper"                  	|
+| **HEALER,**      	| "interested in herbs",           	| "good healer",            	| "great healer",          	| "fantastic healer"             	|
+| **STAR,**        	| "curious about StarClan",        	| "connection to StarClan", 	| "deep StarClan bond",    	| "unshakable StarClan link",    	|
+| **DARK,**        	| "interested in the Dark Forest", 	| "Dark Forest affinity",   	| "deep Dark Forest bond", 	| "unshakable Dark Forest link", 	|
+| **OMEN,**        	| "interested in oddities",        	| "omen seeker",            	| "omen sense",            	| "omen sight"                   	|
+| **DREAM,**       	| "restless sleeper",              	| "strange dreamer",        	| "dream walker",          	| "dream shaper"                 	|
+| **CLAIRVOYANT,** 	| "oddly insightful",              	| "somewhat clairvoyant",   	| "fairly clairvoyant",    	| "incredibly clairvoyant"       	|
+| **PROPHET,**     	| "fascinated by prophecies",      	| "prophecy seeker",        	| "prophecy interpreter",  	| "prophet"                      	|
+| **GHOST**        	| "morbid curiosity",              	| "ghost sense",            	| "ghost sight",           	| "ghost speaker"                	|
+
+
+
 _by summoner (clownthoughts)_
 
 This is a very simple guide to adding or editing thoughts within the developmental version of ClanGen.
